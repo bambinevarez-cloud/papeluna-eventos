@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgNum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4" />
+      <stop offset="100%" stop-color="#fdf4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgNum)"/>
+
+  <!-- Giant Mosaic Number '1' Structure -->
+  <g transform="translate(140, 50)">
+    <!-- Number 1 Frame -->
+    <path d="M 50 80 L 100 30 L 140 30 L 140 320 L 70 320 L 70 290 L 100 290 L 100 70 L 60 100 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="6"/>
+    <!-- Balloons inside mosaic 1 -->
+    <circle cx="120" cy="60" r="16" fill="#f43f5e"/>
+    <circle cx="120" cy="100" r="18" fill="#eab308"/>
+    <circle cx="120" cy="140" r="18" fill="#d8b4fe"/>
+    <circle cx="120" cy="180" r="18" fill="#38bdf8"/>
+    <circle cx="120" cy="220" r="18" fill="#f43f5e"/>
+    <circle cx="120" cy="260" r="18" fill="#fde047"/>
+    <circle cx="100" cy="300" r="15" fill="#c084fc"/>
+    <circle cx="130" cy="300" r="15" fill="#fb7185"/>
+  </g>
+
+  <!-- Giant Mosaic Number '5' Structure -->
+  <g transform="translate(300, 50)">
+    <!-- Number 5 Frame -->
+    <path d="M 50 30 L 160 30 L 160 70 L 90 70 L 90 140 C 140 120 180 160 180 230 C 180 300 130 330 50 320 L 50 270 C 110 280 140 260 140 230 C 140 190 100 180 70 180 L 50 180 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="6"/>
+    <!-- Balloons inside mosaic 5 -->
+    <circle cx="70" cy="50" r="14" fill="#fb7185"/>
+    <circle cx="110" cy="50" r="14" fill="#a855f7"/>
+    <circle cx="150" cy="50" r="14" fill="#fbbf24"/>
+    <circle cx="70" cy="110" r="15" fill="#38bdf8"/>
+    <circle cx="100" cy="160" r="16" fill="#f43f5e"/>
+    <circle cx="150" cy="200" r="18" fill="#eab308"/>
+    <circle cx="150" cy="245" r="18" fill="#c084fc"/>
+    <circle cx="120" cy="290" r="18" fill="#38bdf8"/>
+    <circle cx="70" cy="290" r="16" fill="#fb7185"/>
+  </g>
+</svg>

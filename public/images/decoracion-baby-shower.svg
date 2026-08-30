@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgBaby" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="50%" stop-color="#fff1f2" />
+      <stop offset="100%" stop-color="#fdf4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgBaby)"/>
+
+  <!-- Round Arch Screen -->
+  <circle cx="300" cy="200" r="140" fill="#ffffff" stroke="#e0e7ff" stroke-width="4"/>
+  <text x="300" y="180" font-family="Arial, cursive, sans-serif" font-size="28" font-weight="bold" fill="#6366f1" text-anchor="middle">Oh Baby!</text>
+  <text x="300" y="215" font-family="Arial, sans-serif" font-size="16" fill="#f43f5e" text-anchor="middle">Boy or Girl?</text>
+
+  <!-- Pastel balloons arch around -->
+  <circle cx="160" cy="240" r="45" fill="#bae6fd"/>
+  <circle cx="170" cy="160" r="40" fill="#fbcfe8"/>
+  <circle cx="210" cy="90" r="48" fill="#e0e7ff"/>
+  <circle cx="280" cy="65" r="42" fill="#fef08a"/>
+  <circle cx="350" cy="65" r="45" fill="#bae6fd"/>
+  <circle cx="410" cy="110" r="42" fill="#fbcfe8"/>
+  <circle cx="435" cy="180" r="44" fill="#e0e7ff"/>
+  <circle cx="430" cy="260" r="48" fill="#bae6fd"/>
+
+  <!-- Teddy Bear on pedestal -->
+  <rect x="255" y="260" width="90" height="140" rx="10" fill="#f1f5f9"/>
+  <!-- Teddy Bear Icon -->
+  <circle cx="300" cy="230" r="25" fill="#d97706"/>
+  <circle cx="282" cy="210" r="10" fill="#b45309"/>
+  <circle cx="318" cy="210" r="10" fill="#b45309"/>
+  <circle cx="295" cy="225" r="3" fill="#ffffff"/>
+  <circle cx="305" cy="225" r="3" fill="#ffffff"/>
+  <ellipse cx="300" cy="236" rx="8" ry="6" fill="#fde68a"/>
+</svg>

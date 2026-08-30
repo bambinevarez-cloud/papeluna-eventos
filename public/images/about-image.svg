@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgAbout" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="50%" stop-color="#faf5ff" />
+      <stop offset="100%" stop-color="#fdf2f8" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" rx="20" fill="url(#bgAbout)"/>
+
+  <!-- Workshop / Artisan elements -->
+  <g transform="translate(300, 250)">
+    <!-- Decorative frames -->
+    <rect x="-240" y="-180" width="480" height="360" rx="24" fill="#ffffff" stroke="#fce7f3" stroke-width="3"/>
+    
+    <!-- Big Heart / Balloon Motif -->
+    <circle cx="-90" cy="-60" r="70" fill="#f472b6" opacity="0.85"/>
+    <circle cx="0" cy="-90" r="60" fill="#c084fc" opacity="0.85"/>
+    <circle cx="80" cy="-50" r="75" fill="#fde047" opacity="0.85"/>
+    <circle cx="-30" cy="10" r="65" fill="#38bdf8" opacity="0.85"/>
+    <circle cx="60" cy="20" r="60" fill="#fb7185" opacity="0.85"/>
+
+    <rect x="-160" y="80" width="320" height="70" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="0" y="112" font-family="Arial, sans-serif" font-weight="bold" font-size="16" fill="#be185d" text-anchor="middle">✨ Pasión &amp; Creatividad Artesanal ✨</text>
+    <text x="0" y="134" font-family="Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">Cada detalle pensado para emocionar</text>
+  </g>
+</svg>

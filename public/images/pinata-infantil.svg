@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgInf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8" />
+      <stop offset="100%" stop-color="#fdf4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgInf)"/>
+
+  <!-- Cute Unicorn Piñata Concept -->
+  <g transform="translate(300, 220)">
+    <!-- Unicorn Body -->
+    <ellipse cx="0" cy="40" rx="90" ry="70" fill="#ffffff" stroke="#f472b6" stroke-width="4"/>
+    <!-- Cute mane fringe -->
+    <path d="M -80 0 Q -60 -40 -30 -30 Q 0 -50 30 -30 Q 60 -40 80 0" stroke="#c084fc" stroke-width="8" fill="none"/>
+    <path d="M -70 15 Q -50 -25 -20 -15 Q 10 -35 40 -15 Q 70 -25 90 15" stroke="#38bdf8" stroke-width="8" fill="none"/>
+    <path d="M -60 30 Q -40 -10 -10 0 Q 20 -20 50 0 Q 80 -10 100 30" stroke="#fde047" stroke-width="8" fill="none"/>
+    
+    <!-- Unicorn Head & Snout -->
+    <circle cx="50" cy="-20" r="55" fill="#ffffff" stroke="#f472b6" stroke-width="4"/>
+    <!-- Golden Horn -->
+    <polygon points="70,-70 90,-140 100,-60" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+    <!-- Cute Closed Eye with Lashes -->
+    <path d="M 60 -20 Q 75 -10 90 -20" stroke="#475569" stroke-width="4" fill="none"/>
+    <line x1="75" y1="-15" x2="78" y2="-8" stroke="#475569" stroke-width="3"/>
+    <line x1="83" y1="-17" x2="88" y2="-10" stroke="#475569" stroke-width="3"/>
+    <!-- Cheeks blush -->
+    <circle cx="85" cy="0" r="10" fill="#fda4af" opacity="0.6"/>
+    <!-- Colorful Tassels bottom -->
+    <path d="M -60 110 L -60 170 M -30 110 L -30 170 M 0 110 L 0 170 M 30 110 L 30 170 M 60 110 L 60 170" stroke="#f43f5e" stroke-width="4" stroke-dasharray="6 4"/>
+  </g>
+</svg>

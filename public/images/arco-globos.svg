@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgArco" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="100%" stop-color="#fdf2f8" />
+    </linearGradient>
+    <radialGradient id="pPink" cx="30%" cy="30%" r="70%"><stop offset="0%" stop-color="#fda4af"/><stop offset="100%" stop-color="#f43f5e"/></radialGradient>
+    <radialGradient id="pLilac" cx="30%" cy="30%" r="70%"><stop offset="0%" stop-color="#e9d5ff"/><stop offset="100%" stop-color="#c084fc"/></radialGradient>
+    <radialGradient id="pGold" cx="30%" cy="30%" r="70%"><stop offset="0%" stop-color="#fef08a"/><stop offset="100%" stop-color="#eab308"/></radialGradient>
+    <radialGradient id="pWhite" cx="30%" cy="30%" r="70%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#fed7aa"/></radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgArco)"/>
+  
+  <!-- Backdrop circle -->
+  <circle cx="300" cy="240" r="160" fill="#ffffff" opacity="0.8" stroke="#fbcfe8" stroke-width="2"/>
+  <text x="300" y="240" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#db2777" text-anchor="middle">Happy Birthday</text>
+  
+  <!-- Balloon Arch -->
+  <g>
+    <!-- Left column -->
+    <circle cx="170" cy="350" r="45" fill="url(#pPink)"/>
+    <circle cx="150" cy="270" r="50" fill="url(#pLilac)"/>
+    <circle cx="180" cy="200" r="45" fill="url(#pGold)"/>
+    <circle cx="160" cy="140" r="40" fill="url(#pPink)"/>
+    
+    <!-- Top arch -->
+    <circle cx="220" cy="110" r="45" fill="url(#pWhite)"/>
+    <circle cx="280" cy="90" r="48" fill="url(#pPink)"/>
+    <circle cx="340" cy="95" r="46" fill="url(#pLilac)"/>
+    <circle cx="400" cy="120" r="44" fill="url(#pGold)"/>
+    
+    <!-- Right column -->
+    <circle cx="440" cy="170" r="48" fill="url(#pPink)"/>
+    <circle cx="450" cy="240" r="45" fill="url(#pLilac)"/>
+    <circle cx="430" cy="310" r="50" fill="url(#pWhite)"/>
+    <circle cx="440" cy="370" r="42" fill="url(#pGold)"/>
+
+    <!-- Mini filler balloons -->
+    <circle cx="190" cy="240" r="22" fill="url(#pWhite)"/>
+    <circle cx="250" cy="140" r="24" fill="url(#pGold)"/>
+    <circle cx="370" cy="140" r="22" fill="url(#pPink)"/>
+    <circle cx="410" cy="220" r="25" fill="url(#pLilac)"/>
+    <circle cx="400" cy="280" r="20" fill="url(#pGold)"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgPaq" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="50%" stop-color="#fdf4ff" />
+      <stop offset="100%" stop-color="#f5f3ff" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgPaq)"/>
+
+  <!-- Arch backdrop -->
+  <rect x="220" y="80" width="220" height="320" rx="110" fill="#ffffff" stroke="#fbcfe8" stroke-width="3"/>
+  <text x="330" y="160" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#a855f7" text-anchor="middle">FIESTA VIP</text>
+
+  <!-- Complete set: 3 Pedestals -->
+  <rect x="200" y="270" width="60" height="130" rx="8" fill="#fce7f3"/>
+  <rect x="275" y="240" width="65" height="160" rx="8" fill="#ede9fe"/>
+  <rect x="355" y="290" width="60" height="110" rx="8" fill="#fef3c7"/>
+
+  <!-- Balloon arch around backdrop -->
+  <circle cx="170" cy="180" r="42" fill="#ec4899"/>
+  <circle cx="195" cy="115" r="45" fill="#a855f7"/>
+  <circle cx="260" cy="70" r="46" fill="#fde047"/>
+  <circle cx="330" cy="60" r="48" fill="#fb7185"/>
+  <circle cx="400" cy="80" r="44" fill="#c084fc"/>
+  <circle cx="455" cy="140" r="45" fill="#f43f5e"/>
+  <circle cx="475" cy="220" r="46" fill="#eab308"/>
+
+  <!-- Hanging Piñata Right -->
+  <g transform="translate(130, 290)">
+    <circle cx="0" cy="0" r="30" fill="#ec4899"/>
+    <polygon points="0,-45 -10,-20 10,-20" fill="#fde047"/>
+    <polygon points="0,45 -10,20 10,20" fill="#8b5cf6"/>
+    <polygon points="-45,0 -20,-10 -20,10" fill="#38bdf8"/>
+    <polygon points="45,0 20,-10 20,10" fill="#10b981"/>
+    <text x="0" y="5" font-size="14" text-anchor="middle" fill="#ffffff">🪅</text>
+  </g>
+</svg>

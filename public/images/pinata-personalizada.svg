@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgPin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="100%" stop-color="#faf5ff" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgPin)"/>
+
+  <!-- Hanging rope -->
+  <line x1="300" y1="0" x2="300" y2="120" stroke="#78350f" stroke-width="4"/>
+
+  <!-- Star Traditional 3D Piñata (Pastel Elegant Style) -->
+  <g transform="translate(300, 240)">
+    <!-- Cones / Peaks -->
+    <!-- Top -->
+    <polygon points="0,-160 -35,-50 35,-50" fill="#f43f5e"/>
+    <polygon points="0,-160 -15,-60 15,-60" fill="#fda4af"/>
+    <!-- Bottom -->
+    <polygon points="0,160 -35,50 35,50" fill="#8b5cf6"/>
+    <!-- Left -->
+    <polygon points="-160,0 -50,-35 -50,35" fill="#ec4899"/>
+    <!-- Right -->
+    <polygon points="160,0 50,-35 50,35" fill="#eab308"/>
+    <!-- Top-Right -->
+    <polygon points="120,-120 40,-20 15,-50" fill="#38bdf8"/>
+    <!-- Top-Left -->
+    <polygon points="-120,-120 -40,-20 -15,-50" fill="#10b981"/>
+    <!-- Bottom-Right -->
+    <polygon points="120,120 40,20 15,50" fill="#f97316"/>
+    <!-- Bottom-Left -->
+    <polygon points="-120,120 -40,20 -15,50" fill="#06b6d4"/>
+
+    <!-- Central sphere / drum -->
+    <circle cx="0" cy="0" r="65" fill="#ffffff" stroke="#fbcfe8" stroke-width="4"/>
+    <circle cx="0" cy="0" r="50" fill="#fdf2f8"/>
+    <text x="0" y="8" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#db2777" text-anchor="middle">★ ARTE ★</text>
+
+    <!-- Ribbons/Tassels on tips -->
+    <path d="M 0 160 Q -10 190 0 220 M 0 160 Q 10 190 5 220" stroke="#8b5cf6" stroke-width="3" fill="none"/>
+    <path d="M 160 0 Q 190 -10 220 0 M 160 0 Q 190 10 220 5" stroke="#eab308" stroke-width="3" fill="none"/>
+    <path d="M -160 0 Q -190 -10 -220 0 M -160 0 Q -190 10 -220 5" stroke="#ec4899" stroke-width="3" fill="none"/>
+  </g>
+</svg>
